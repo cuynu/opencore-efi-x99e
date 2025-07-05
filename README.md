@@ -1,6 +1,6 @@
 # OpenCore EFI for X99E (v1.4)
 
-![Hackintosh Preview Screenshot](uploads/19dd8eb211d7542f61cad3e0f89eaa62/image.png)
+![Hackintosh Preview Screenshot](https://gitlab.com/cuynu/opencore-efi-x99e/-/wikis/uploads/19dd8eb211d7542f61cad3e0f89eaa62/image.png)
 
 # [Download EFI](https://gitlab.com/cuynu/opencore-efi-x99e/-/archive/main/opencore-efi-x99e-main.zip)
 
