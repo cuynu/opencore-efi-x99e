@@ -28,7 +28,9 @@
 - Everything else... 
 
 # :apple: Tested macOS Versions
+- [x] Sequoia 15.6
 - [x] Sequoia 15.5
+- [x] Ventura 13.7.8
 
 # :gear: Usage (Credit : [Gabriel Maia](https://github.com/gabrielmaialva33))
 1. Make your USB installer with [**this guide**](https://dortania.github.io/OpenCore-Install-Guide/installer-guide/)
