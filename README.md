@@ -1,6 +1,6 @@
 # OpenCore EFI for X99E (v1.4)
 
-![Hackintosh Preview Screenshot](https://gitlab.com/cuynu/opencore-efi-x99e/-/wikis/uploads/19dd8eb211d7542f61cad3e0f89eaa62/image.png)
+![Hackintosh Preview Screenshot](https://gitlab.com/cuynu/opencore-efi-x99e/-/wikis/uploads/299527289964d94f0361ab66ce156aae/Screenshot_2025-10-13_at_22.07.48.png)
 
 > [!WARNING]
 > You are NOT recommended to use SMBIOS from this repository, it MUST be unique for every machine !!!
@@ -21,7 +21,7 @@
 | BIOS | X99E Ver:1.0 02/22/2024 17:32:57 |                          
 | GPU | PowerColor RX570 8GB Hynix   
 | OpenCore version | [1.0.4](https://github.com/acidanthera/OpenCorePkg/releases/tag/1.0.4)      
-| macOS version | 15.5 (24F74) x86_64
+| macOS version | 15.7.1 (24G231) x86_64
 | SMBIOS | iMac15,1                                       
 
 # What works
