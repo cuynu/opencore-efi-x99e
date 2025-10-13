@@ -2,7 +2,10 @@
 
 ![Hackintosh Preview Screenshot](https://gitlab.com/cuynu/opencore-efi-x99e/-/wikis/uploads/19dd8eb211d7542f61cad3e0f89eaa62/image.png)
 
-# [Download EFI](https://gitlab.com/cuynu/opencore-efi-x99e/-/archive/main/opencore-efi-x99e-main.zip)
+> [!IMPORTANT]
+> You are NOT recommended to use SMBIOS from this repository, it MUST be unique for every macOS installation !!!
+
+# Download EFI : [GitLab](https://gitlab.com/cuynu/opencore-efi-x99e/-/archive/main/opencore-efi-x99e-main.zip) | [Selfhost](http://cuynutt.ddns.net/cuynu/opencore-efi-x99e/archive/main.zip) | [Disroot](https://git.disroot.org/cuynu/opencore-efi-x99e/archive/main.zip)
 
 # :desktop_computer: Specification
 
@@ -27,7 +30,11 @@
 - [x] Sleep mode 
 - Everything else... 
 
+# Known issues
+- Installation might fail with some SSDs, such as eekoo 120gb SSD.
+
 # :apple: Tested macOS Versions
+- [x] Sequoia 15.7.1
 - [x] Sequoia 15.6
 - [x] Sequoia 15.5
 - [x] Ventura 13.7.8
@@ -43,7 +50,6 @@
    **](https://www.wikihow.com/Find-the-MAC-Address-of-Your-Computer)
 5. Boot it!
 
-> ⚠️ **IMPORTANT**: You CAN NOT use SMBIOS from this repository, it MUST be unique for every macOS installation !!!
 
 # :star: Credits
 - [[Bootloader] OpenCore](https://github.com/acidanthera/OpenCorePkg)
